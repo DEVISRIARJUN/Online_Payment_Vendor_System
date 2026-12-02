@@ -1,0 +1,122 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: "Inter", system-ui, sans-serif;
+    background-color: #f8f9fc;
+    color: #0f172a;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: "Plus Jakarta Sans", "Inter", system-ui, sans-serif;
+  }
+}
+
+.glass-nav {
+  background: rgba(255, 255, 255, 0.84);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+}
+
+.hero-aurora {
+  background:
+    radial-gradient(65% 75% at 85% 15%, rgba(139, 92, 246, 0.42) 0%, rgba(139, 92, 246, 0) 65%),
+    radial-gradient(55% 65% at 15% 85%, rgba(20, 184, 166, 0.30) 0%, rgba(20, 184, 166, 0) 65%),
+    linear-gradient(135deg, #090d1f 0%, #171b42 50%, #0b1633 100%);
+}
+
+.btn-primary-grad {
+  background: linear-gradient(135deg, #6366f1 0%, #7c3aed 55%, #4f46e5 100%);
+}
+
+.btn-primary-grad:hover {
+  background: linear-gradient(135deg, #4f46e5 0%, #6d28d9 55%, #4338ca 100%);
+}
+
+/* Situational Natural Page Canvases */
+.bg-situation-home {
+  background:
+    radial-gradient(45% 40% at 10% 18%, rgba(99, 102, 241, 0.12) 0%, transparent 70%),
+    radial-gradient(45% 40% at 92% 28%, rgba(20, 184, 166, 0.13) 0%, transparent 70%),
+    radial-gradient(50% 45% at 50% 80%, rgba(244, 114, 182, 0.09) 0%, transparent 75%),
+    linear-gradient(180deg, #fafbff 0%, #f5f7ff 50%, #fffaf5 100%);
+}
+
+.bg-situation-explore {
+  background:
+    radial-gradient(48% 42% at 8% 12%, rgba(124, 58, 237, 0.14) 0%, transparent 70%),
+    radial-gradient(45% 42% at 92% 22%, rgba(236, 72, 153, 0.12) 0%, transparent 70%),
+    radial-gradient(50% 45% at 45% 88%, rgba(56, 189, 248, 0.12) 0%, transparent 75%),
+    linear-gradient(180deg, #faf7ff 0%, #f5f3ff 50%, #f0f9ff 100%);
+}
+
+.bg-situation-wellness {
+  background:
+    radial-gradient(48% 45% at 12% 15%, rgba(16, 185, 129, 0.16) 0%, transparent 70%),
+    radial-gradient(45% 45% at 88% 30%, rgba(56, 189, 248, 0.14) 0%, transparent 70%),
+    linear-gradient(180deg, #f2fcf8 0%, #ecfdf5 55%, #f0f9ff 100%);
+}
+
+.bg-situation-warm {
+  background:
+    radial-gradient(48% 45% at 10% 15%, rgba(245, 158, 11, 0.16) 0%, transparent 70%),
+    radial-gradient(45% 45% at 90% 25%, rgba(244, 63, 94, 0.12) 0%, transparent 70%),
+    linear-gradient(180deg, #fffbf2 0%, #fff7ed 55%, #fff1f2 100%);
+}
+
+.bg-situation-beauty {
+  background:
+    radial-gradient(48% 45% at 12% 15%, rgba(244, 63, 94, 0.14) 0%, transparent 70%),
+    radial-gradient(45% 45% at 88% 28%, rgba(192, 132, 252, 0.15) 0%, transparent 70%),
+    linear-gradient(180deg, #fff5f7 0%, #fdf2f8 55%, #faf5ff 100%);
+}
+
+.bg-situation-vendors {
+  background:
+    radial-gradient(45% 45% at 12% 15%, rgba(16, 185, 129, 0.14) 0%, transparent 70%),
+    radial-gradient(45% 45% at 88% 25%, rgba(6, 182, 212, 0.14) 0%, transparent 70%),
+    radial-gradient(45% 45% at 50% 85%, rgba(99, 102, 241, 0.09) 0%, transparent 75%),
+    linear-gradient(180deg, #f2fbf8 0%, #ecfeff 55%, #f5f7ff 100%);
+}
+
+.bg-situation-storefront {
+  background:
+    radial-gradient(45% 40% at 10% 10%, rgba(99, 102, 241, 0.13) 0%, transparent 70%),
+    radial-gradient(45% 40% at 90% 20%, rgba(245, 158, 11, 0.11) 0%, transparent 70%),
+    radial-gradient(50% 45% at 50% 85%, rgba(20, 184, 166, 0.10) 0%, transparent 75%),
+    linear-gradient(180deg, #f9faff 0%, #fffdf7 55%, #f3fbf8 100%);
+}
+
+.bg-situation-customer {
+  background:
+    radial-gradient(45% 45% at 15% 10%, rgba(56, 189, 248, 0.14) 0%, transparent 70%),
+    radial-gradient(45% 45% at 85% 25%, rgba(99, 102, 241, 0.13) 0%, transparent 70%),
+    radial-gradient(45% 45% at 50% 85%, rgba(16, 185, 129, 0.09) 0%, transparent 75%),
+    linear-gradient(180deg, #f2f8ff 0%, #f5f3ff 60%, #f4fbf9 100%);
+}
+
+.bg-situation-vendor {
+  background:
+    radial-gradient(45% 45% at 12% 12%, rgba(16, 185, 129, 0.14) 0%, transparent 70%),
+    radial-gradient(45% 45% at 88% 22%, rgba(6, 182, 212, 0.13) 0%, transparent 70%),
+    radial-gradient(45% 45% at 50% 88%, rgba(245, 158, 11, 0.09) 0%, transparent 75%),
+    linear-gradient(180deg, #f2fbf7 0%, #ecfeff 60%, #fffdf5 100%);
+}
+
+.bg-situation-admin {
+  background:
+    radial-gradient(45% 45% at 12% 12%, rgba(139, 92, 246, 0.14) 0%, transparent 70%),
+    radial-gradient(45% 45% at 88% 22%, rgba(244, 63, 94, 0.12) 0%, transparent 70%),
+    radial-gradient(45% 45% at 50% 88%, rgba(245, 158, 11, 0.10) 0%, transparent 75%),
+    linear-gradient(180deg, #faf5ff 0%, #fff1f2 60%, #fffbeb 100%);
+}
+
+.bg-situation-auth {
+  background:
+    radial-gradient(50% 50% at 15% 15%, rgba(99, 102, 241, 0.16) 0%, transparent 70%),
+    radial-gradient(50% 50% at 85% 20%, rgba(236, 72, 153, 0.13) 0%, transparent 70%),
+    radial-gradient(50% 50% at 50% 90%, rgba(20, 184, 166, 0.13) 0%, transparent 75%),
+    linear-gradient(180deg, #f5f3ff 0%, #fdf2f8 50%, #ecfeff 100%);
+}
