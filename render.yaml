@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: online-payment-vendor-system
+    runtime: python
+    plan: free
+    buildCommand: "./build.sh"
+    startCommand: "cd backend && python manage.py migrate --noinput && python manage.py seed_demo --if-empty && gunicorn config.wsgi:application --bind 0.0.0.0:$PORT --workers 2"
+    healthCheckPath: /api/v1/core/health/
+    envVars:
+      - key: DJANGO_ENV
+        value: prod
+      - key: PYTHON_VERSION
+        value: "3.12.7"
+      - key: SECRET_KEY
+        generateValue: true
+      - key: CELERY_TASK_ALWAYS_EAGER
+        value: "True"
+      - key: RAZORPAY_WEBHOOK_SECRET
+        generateValue: true

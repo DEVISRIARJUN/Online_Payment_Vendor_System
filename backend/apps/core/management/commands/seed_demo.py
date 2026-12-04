@@ -21,8 +21,18 @@ User = get_user_model()
 class Command(BaseCommand):
     help = "Seed BookifyPro with realistic demo categories, vendors, services, users, and bookings."
 
+    def add_arguments(self, parser):
+        parser.add_argument(
+            "--if-empty",
+            action="store_true",
+            help="Skip seeding if users already exist in the database.",
+        )
+
     @transaction.atomic
     def handle(self, *args, **options):
+        if options.get("if_empty") and User.objects.exists():
+            self.stdout.write("Database already has users; skipping seed_demo.")
+            return
         PlatformSetting.get_solo()
 
         admin_user, _ = User.objects.get_or_create(
